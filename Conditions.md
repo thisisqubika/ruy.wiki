@@ -1,8 +1,8 @@
 ### assert
 
-Evaluates that the value of a context's attribute is truthy.
+Evaluates that the value of a context's key is truthy.
 
-Form: `assert <attribute>`
+Form: `assert <key>`
 
 Example:
 ```ruby
@@ -124,3 +124,38 @@ When `context = { grade: 'D' }` => `true`
 When `context = { grade: 'E' }` => `false`
 
 `attribute` is optional. If absent, the condition will be evaluated against the context itself.
+
+### in
+
+Evaluates that the value of a context's attribute is in (`#include?`) a given array.
+
+Form: `in <ary>, <attribute>`
+
+Example:
+```ruby
+  in ['Saturday', 'Sunday'], :day_of_week
+```
+
+When `context = { day_of_week: 'Sunday' }` => `true`
+
+When `context = { day_of_week: 'Monday' }` => `false`
+
+`attribute` is optional. If absent, the condition will be evaluated against the context itself.
+
+### include
+
+Evaluates that the value of a context's key includes (`#include?`) a given value.
+
+Form: `include <member>, <key>`
+
+Example:
+```ruby
+  include '', :day_of_week
+```
+
+When `context = { day_of_week: 'Friday' }` => `true`
+
+When `context = { day_of_week: 'Monday' }` => `false`
+
+`attribute` is optional. If absent, the condition will be evaluated against the context itself.
+
