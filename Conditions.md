@@ -315,7 +315,7 @@ Form: `some { sub-condition, ... }`
 
 Example:
 ```ruby
-  every :people do
+  some :people do
     greater_than_or_equal 21, :age
   end
 ```
