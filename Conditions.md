@@ -159,9 +159,11 @@ When `context = { hour: 15 }` => `false`
 
 ### in
 
-Evaluates that the value of a context's key is in (`#include?`) a given array.
+Evaluates that the value of a context's key is in (`#include?`) a given array/range.
 
-Form: `in <ary>, <key>`
+Forms:
+ - `in <ary>, <key>`
+ - `in <rng>, <key>`
 
 Example:
 ```ruby
@@ -173,6 +175,12 @@ When `context = { day_of_week: 'Sunday' }` => `true`
 When `context = { day_of_week: 'Monday' }` => `false`
 
 `key` is optional. If absent, the condition will be evaluated against the context itself.
+
+Example with range:
+
+```ruby
+  in 'a'..'z', :char
+```
 
 ### include
 
