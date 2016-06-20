@@ -1,3 +1,4 @@
 Index:
 
+* [[Usage]]
 * [[Conditions]]
