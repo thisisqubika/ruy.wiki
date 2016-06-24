@@ -110,7 +110,9 @@ When `context = { year: 2_016 }` => `false`
 
 Evaluates that the value of a context's key is between (`from <= ? <= to`) two values.
 
-Form: `between <from>, <to>,  <key>`
+Forms: 
+  * `between <from>, <to>,  <key>`
+  * `between from..to, key`
 
 Example:
 ```ruby
@@ -123,6 +125,10 @@ When `context = { grade: 'D' }` => `true`
 
 When `context = { grade: 'E' }` => `false`
 
+Example with Range:
+``` ruby
+  between 'B'..'D', :grade
+```
 `key` is optional. If absent, the condition will be evaluated against the context itself.
 
 ### in_cyclic_order
