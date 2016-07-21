@@ -1,3 +1,23 @@
+### List of conditions
+
+* [assert](#assert)
+* [eq](#eq)
+* [greater_than](#greater_than)
+* [greater_than_or_equal](#greater_than_or_equal)
+* [less_than](#less_than)
+* [less_than_or_equal](#less_than_or_equal)
+* [between](#between)
+* [in_cyclic_order](#in_cyclic_order)
+* [belong](#belong)
+* [include](#include)
+* [all](#all)
+* [any](#any)
+* [except](#except)
+* [cond](#cond)
+* [every](#every)
+* [some](#some)
+* [dig](#dig)
+
 ### assert
 
 Evaluates that the value of a context's key is truthy.
