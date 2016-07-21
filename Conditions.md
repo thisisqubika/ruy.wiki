@@ -163,17 +163,17 @@ When `context = { hour: 15 }` => `false`
 
 `key` is optional. If absent, the condition will be evaluated against the context itself.
 
-### in
+### belong
 
-Evaluates that the value of a context's key is in (`#include?`) a given array/range.
+Evaluates that the value of a context's key belongs to (`#include?`) a given array/range.
 
 Forms:
- - `in <ary>, <key>`
- - `in <rng>, <key>`
+ - `belong <ary>, <key>`
+ - `belong <rng>, <key>`
 
 Example:
 ```ruby
-  in ['Saturday', 'Sunday'], :day_of_week
+  belong ['Saturday', 'Sunday'], :day_of_week
 ```
 
 When `context = { day_of_week: 'Sunday' }` => `true`
@@ -185,7 +185,7 @@ When `context = { day_of_week: 'Monday' }` => `false`
 Example with range:
 
 ```ruby
-  in 'a'..'z', :char
+  belong 'a'..'z', :char
 ```
 
 ### include
